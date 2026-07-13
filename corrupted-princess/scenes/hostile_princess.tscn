@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://cp_hostile_princess"]
+
+[ext_resource type="Script" path="res://scripts/hostile_princess.gd" id="1_hostile"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(36, 70)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hit"]
+size = Vector2(42, 76)
+
+[node name="HostilePrincess" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_hostile")
+
+[node name="VisualHolder" type="Node2D" parent="."]
+scale = Vector2(0.85, 0.85)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -35)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="HitArea" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitArea"]
+position = Vector2(0, -35)
+shape = SubResource("RectangleShape2D_hit")

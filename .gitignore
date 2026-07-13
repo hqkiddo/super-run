@@ -1,0 +1,13 @@
+# Godot 4
+.godot/
+*.import
+
+# macOS
+.DS_Store
+
+# Save data (local per machine)
+# user:// saves are outside the repo
+
+# Editor
+*.swp
+*~

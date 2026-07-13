@@ -1,0 +1,89 @@
+[gd_scene load_steps=2 format=3 uid="uid://mainmenu001"]
+
+[ext_resource type="Script" path="res://scripts/main_menu.gd" id="1_menu"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.1, 0.1, 0.18, 1)
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -250.0
+offset_right = 300.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "SUPER-RUN"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="VBox"]
+layout_mode = 2
+text = "Run. Fight. Learn. Level Up."
+horizontal_alignment = 1
+
+[node name="ProfileHBox" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="ProfileLabel" type="Label" parent="VBox/ProfileHBox"]
+layout_mode = 2
+text = "Player:"
+
+[node name="ProfileOption" type="OptionButton" parent="VBox/ProfileHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="GradeHBox" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="GradeLabel" type="Label" parent="VBox/GradeHBox"]
+layout_mode = 2
+text = "Grade:"
+
+[node name="GradeOption" type="OptionButton" parent="VBox/GradeHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ChapterList" type="ItemList" parent="VBox"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+
+[node name="CoinsLabel" type="Label" parent="VBox"]
+layout_mode = 2
+text = "Coins: 0"
+
+[node name="PowersLabel" type="Label" parent="VBox"]
+layout_mode = 2
+text = "Powers: speed"
+
+[node name="PlayButton" type="Button" parent="VBox"]
+layout_mode = 2
+text = "PLAY!"
+
+[node name="ControlsHelp" type="Label" parent="VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Controls: A/D move | Space jump/fly/slam | Shift dash | J punch | K ice | L fire | 1 laser | U weather"
+horizontal_alignment = 1

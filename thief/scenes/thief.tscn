@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://thief_thief"]
+
+[ext_resource type="Script" path="res://scripts/thief.gd" id="1_thief"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 14.0
+
+[node name="Thief" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_thief")
+
+[node name="Visual" type="Node2D" parent="."]
+z_index = 5
+
+[node name="Marker" type="Node2D" parent="."]
+z_index = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_body")

@@ -1,0 +1,52 @@
+{
+  "kinder": [
+    {"question": "How many stars? ⭐⭐⭐", "answer": 3, "hint": "Count each star one by one."},
+    {"question": "What is 1 + 2?", "answer": 3, "hint": "Hold up 1 finger, then add 2 more."},
+    {"question": "How many sides does a triangle have?", "answer": 3, "hint": "Tri means three."},
+    {"question": "What is 2 + 2?", "answer": 4, "hint": "Two plus two more."},
+    {"question": "How many fingers on one hand?", "answer": 5, "hint": "Count your fingers."},
+    {"question": "What comes after 4?", "answer": 5, "hint": "Count: 1, 2, 3, 4, ..."},
+    {"question": "How many dots? ●●", "answer": 2, "hint": "Count the dots."},
+    {"question": "What is 3 + 1?", "answer": 4, "hint": "Three plus one more."}
+  ],
+  "early": [
+    {"question": "What is 7 + 5?", "answer": 12, "hint": "7 + 3 = 10, then add 2 more."},
+    {"question": "What is 15 - 8?", "answer": 7, "hint": "Start at 15, count back 8."},
+    {"question": "What is 9 + 6?", "answer": 15, "hint": "9 + 1 = 10, then add 5."},
+    {"question": "What is 14 - 5?", "answer": 9, "hint": "14 - 4 = 10, then subtract 1."},
+    {"question": "What is 8 + 7?", "answer": 15, "hint": "8 + 2 = 10, then add 5."},
+    {"question": "What is 18 - 9?", "answer": 9, "hint": "9 + 9 = 18."},
+    {"question": "What is 6 + 9?", "answer": 15, "hint": "6 + 4 = 10, then add 5."},
+    {"question": "What is 12 - 7?", "answer": 5, "hint": "12 - 2 = 10, then subtract 5."}
+  ],
+  "middle": [
+    {"question": "What is 6 × 7?", "answer": 42, "hint": "6 × 7 = 6 × 5 + 6 × 2."},
+    {"question": "What is 8 × 4?", "answer": 32, "hint": "8 × 4 is double 8 × 2."},
+    {"question": "What is 56 ÷ 8?", "answer": 7, "hint": "How many 8s fit in 56?"},
+    {"question": "What is 1/2 of 10?", "answer": 5, "hint": "Half means split into 2 equal groups."},
+    {"question": "What is 9 × 5?", "answer": 45, "hint": "9 × 5 = 9 × 10 ÷ 2."},
+    {"question": "What is 72 ÷ 9?", "answer": 8, "hint": "9 × 8 = 72."},
+    {"question": "What is 3/4 of 12?", "answer": 9, "hint": "Find 1/4 first (12 ÷ 4), then multiply by 3."},
+    {"question": "What is 7 × 8?", "answer": 56, "hint": "7 × 8 = 7 × 4 × 2."}
+  ],
+  "upper": [
+    {"question": "What is 3.5 + 2.8?", "answer": 6.3, "hint": "Add tenths: 5 + 8 = 13, carry the 1."},
+    {"question": "What is 12 × 1.5?", "answer": 18, "hint": "12 × 1.5 is half of 12 × 3."},
+    {"question": "What is 2 + 3 × 4?", "answer": 14, "hint": "Multiply first: 3 × 4 = 12, then add 2."},
+    {"question": "Tom has 5 apples and buys 3 bags of 4. How many total?", "answer": 17, "hint": "5 + (3 × 4)."},
+    {"question": "What is 48 ÷ 0.6?", "answer": 80, "hint": "Multiply top and bottom by 10."},
+    {"question": "What is 2.4 × 5?", "answer": 12, "hint": "24 × 5 = 120, then place the decimal."},
+    {"question": "What is (8 + 2) × 3?", "answer": 30, "hint": "Parentheses first: 8 + 2 = 10."},
+    {"question": "A rope is 3/5 meter. How many cm? (1m = 100cm)", "answer": 60, "hint": "3/5 of 100."}
+  ],
+  "challenge": [
+    {"question": "Solve for x: x + 7 = 15", "answer": 8, "hint": "What plus 7 equals 15?"},
+    {"question": "What is -3 + 9?", "answer": 6, "hint": "Start at -3, move 9 steps right."},
+    {"question": "What is 2/3 + 1/6?", "answer": 0.833, "hint": "Convert to sixths: 4/6 + 1/6.", "accept": ["5/6"]},
+    {"question": "A recipe needs 2:3 flour to sugar. If 6 cups flour, how much sugar?", "answer": 9, "hint": "2:3 means flour × 1.5 = sugar."},
+    {"question": "What is 15% of 80?", "answer": 12, "hint": "10% of 80 = 8, 5% = half of that."},
+    {"question": "Solve: 2x - 4 = 10", "answer": 7, "hint": "Add 4 to both sides, then divide by 2."},
+    {"question": "What is (-2) × (-5)?", "answer": 10, "hint": "Negative × negative = positive."},
+    {"question": "What is the ratio 12:8 in simplest form? (answer as first number)", "answer": 3, "hint": "Divide both by 4: 12:8 = 3:2.", "accept": ["3:2"]}
+  ]
+}

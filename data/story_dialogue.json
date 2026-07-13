@@ -1,0 +1,62 @@
+{
+  "chapter_1": {
+    "title": "Chapter 1: Speed Dash",
+    "intro": [
+      {"speaker": "Coach Gale", "text": "Chapter 1 is all about SPEED! You're a skinny Noobie — use Shift to dash past the buff bots."},
+      {"speaker": "Coach Gale", "text": "Run through the Neutral Zone, then fight in the Speed Arena. Master dash to win!"}
+    ],
+    "outro": [
+      {"speaker": "Coach Gale", "text": "Speed Dash mastered! Chapter 2 unlocks ICE TRAP in the Aqua District."}
+    ]
+  },
+  "chapter_2": {
+    "title": "Chapter 2: Ice Trap",
+    "intro": [
+      {"speaker": "Coach Gale", "text": "Chapter 2 teaches ICE TRAP! Freeze those huge buff bots in icicles."},
+      {"speaker": "Coach Gale", "text": "Press K in the Ice Arena. Water power is yours to learn!"}
+    ],
+    "outro": [
+      {"speaker": "Coach Gale", "text": "Ice Trap unlocked! Chapter 3 brings FIRE BURST in Ember Heights."}
+    ]
+  },
+  "chapter_3": {
+    "title": "Chapter 3: Fire Burst",
+    "intro": [
+      {"speaker": "Coach Gale", "text": "Chapter 3 is FIRE BURST! Blast flames at the buff bots in the heat."},
+      {"speaker": "Coach Gale", "text": "Press L in the Fire Arena. Short range, but super powerful!"}
+    ],
+    "outro": [
+      {"speaker": "Coach Gale", "text": "Fire Burst unlocked! Chapter 4 opens the Laser Citadel."}
+    ]
+  },
+  "chapter_4": {
+    "title": "Chapter 4: Laser Eyes",
+    "intro": [
+      {"speaker": "Coach Gale", "text": "Chapter 4 — LASER EYES! The whole arena is built for beam battles."},
+      {"speaker": "Coach Gale", "text": "Press 1 to shoot lasers through the red mirrors. Line up the buff bots!"}
+    ],
+    "outro": [
+      {"speaker": "Coach Gale", "text": "Laser Eyes unlocked! Chapter 5 takes you to the Storm Spire."}
+    ]
+  },
+  "chapter_5": {
+    "title": "Chapter 5: Weather Control",
+    "intro": [
+      {"speaker": "Coach Gale", "text": "Chapter 5 — WEATHER CONTROL! Rain, lightning, and wind on the Storm Spire."},
+      {"speaker": "Coach Gale", "text": "Press U to call a storm. Watch your step — the platforms have gaps!"}
+    ],
+    "outro": [
+      {"speaker": "Coach Gale", "text": "Weather Control unlocked! Chapter 6 is the Sky Colosseum."}
+    ]
+  },
+  "chapter_6": {
+    "title": "Chapter 6: Sky Crash",
+    "intro": [
+      {"speaker": "Coach Gale", "text": "Chapter 6 — SKY CRASH! Floating platforms high above the clouds."},
+      {"speaker": "Coach Gale", "text": "Press Space twice to fly, then Space again to slam down on enemies!"}
+    ],
+    "outro": [
+      {"speaker": "Coach Gale", "text": "You unlocked every power! You're a true elemental hero!"}
+    ]
+  }
+}
